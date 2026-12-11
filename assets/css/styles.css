@@ -212,9 +212,8 @@ body.menu-open { overflow: hidden; }
 .status.is-closed::before { background: #C2410C; }
 
 .hero__media { position: relative; }
-.hero__art { border-radius: var(--radius-lg); overflow: hidden; aspect-ratio: 400 / 440; }
-.hero__art svg { width: 100%; height: 100%; }
-.hero__media img { width: 100%; height: 100%; object-fit: cover; border-radius: var(--radius-lg); }
+.hero__art { border-radius: var(--radius-lg); overflow: hidden; aspect-ratio: 4 / 5; background: var(--bg-soft); }
+.hero__art img { width: 100%; height: 100%; object-fit: cover; }
 
 .hero__card {
   position: absolute; left: 16px; right: 16px; bottom: 16px;
